@@ -1,4 +1,87 @@
+body{
+  background: gainsboro;
+  color: black;
+}
+
 header{ 
     background-color: royalblue; 
     color: white;
+    padding: 20px 20px 20px 20px;
+}
+
+.table_header{
+    width:100%
+}
+
+.td_links{
+    text-align:right;
+}
+
+.header_links{
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+section{
+  text-align:center;
+}
+
+.section_sobre_mi{
+    width:100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.image_sobre_mi{
+    width: 150px;
+}
+
+.section_mis_proyectos{
+    width: 900px;
+    margin: 0 auto;
+}
+
+.section_conocimientos{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.img_conocimientos{
+    width:96px;
+    height:96px;
+}
+
+.section_contacto{
+  width: 600px;
+  margin: 0 auto;
+  background-color: royalblue;
+  color: black;
+}
+
+.section_contacto div{
+    padding: 10px;
+}
+
+.section_contacto input{
+    padding: 10px;
+    width: 500px;
+}
+
+footer {
+  text-align:center;
+  background: black;
+  color: white;
+}
+
+footer img{
+    width:48px; 
+    height:48px; 
+    vertical-align:middle;
+    padding: 8px;
+    filter: invert(1);
 }
