@@ -7,42 +7,197 @@
     <link rel="stylesheet" href="./estilos.css">
 </head>
 <body>
-    <header>
-        
-        Juan Facundo Grimalt
-        <a href="">Sobre mi</a>
-        <a href="">Mis proyectos</a>
-        <a href="">Skills</a>
-        <a href="#form">Contacto </a>        
-        <a href="#footer">Redes</a>
-        
-        
+    <header id="header">
+        <table class="table_header">
+            <tr>
+                <td>
+                    <label>Juan Facundo Grimalt</label>
+                </td>
+                <td class="td_links">
+                    <a class="header_links" href="#sobre_mi">Acerca de mi</a>
+                    <a class="header_links" href="#mis_proyectos">Mis proyectos</a>                    
+                    <a class="header_links" href="#conocimientos">Skills</a>
+                    <a class="header_links" href="#contacto">Contacto </a>        
+                    <a class="header_links" href="#footer">Redes</a>
+                </td>
+            </tr>
+        </table>
     </header>
-    <section>
-        <p>Hola, soy Facundo. Vivo en Buenos Aires, Argentina. Estudio la Tecnicatura Universitaria en Programación en la Universidad Tecnológica Nacional (UTN), Facultad Regional General Pacheco. Actualmente trabajo en Accenture como consultor de Oracle Transportation Management (OTM) y desarrollador de aplicaciones móviles, con foco en Java y Kotlin, y experiencia con el motor de enrutamiento de HERE (HERE Routing).</p>
+    <section class="section_sobre_mi" id="sobre_mi">
+        <table>
+            <tr>
+                <td width= 20%;></td>
+                <td width= 30%;>
+                    <img class="image_sobre_mi" src="https://w7.pngwing.com/pngs/875/44/png-transparent-computer-icons-user-profile-cv-miscellaneous-cdr-face.png" alt="">        
+                </td>
+                <td>
+                    <p style="text-align:left;">Hola, soy Facundo. Vivo en Buenos Aires, Argentina. Estudio la Tecnicatura Universitaria en Programación en la Universidad Tecnológica Nacional (UTN), Facultad Regional General Pacheco. Actualmente trabajo en Accenture como consultor de Oracle Transportation Management (OTM) y desarrollador de aplicaciones móviles, con foco en Java y Kotlin, y experiencia con el motor de enrutamiento de HERE (HERE Routing).</p>
+                </td>
+                <td width= 20%;></td>
+            </tr>
+        </table>
     </section>
-    <section>
-        <h2>Mis Proyectos</h2>
-        <p>1_ Gestor de ventas de pasajes | 2_ Sistema de stocks | 3_ Servidor con json</p>
+
+    <section class="section_mis_proyectos" id="mis_proyectos">         
+        <h2>Mis Proyectos</h2>        
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <div>
+                            <h3>Gestor de ventas de pasajes</h3>
+                        </div>
+                            <p>ABM de clientes/coordinadores, reservas, historial de deudas y paquetes.</p>
+                        </div>
+                        <div>
+                            <p>Desarrolado con: C++</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div>
+                            <h3>Sistema de inventario</h3>
+                        </div>
+                            <p>ABM de artículos, marcas y categorías; múltiples imágenes por artículo.</p>
+                        </div>
+                        <div>
+                            <p>Desarrolado con: C#</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div>
+                            <h3>Servidor local con Json</h3>
+                        </div>
+                            <p>endpoints de prueba con datos simulados para testing móvil.</p>
+                        </div>
+                        <div>
+                            <p>Desarrolado con: Node.js + JSON</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
     </section>
-    <section>
-        <h2>Conocimientos</h2>
-        <p>java | kotlin | c++ | c# | sql | oraclesql | xml | json | XSLT | nodejs | html | css</p>
+
+    <section class="section_conocimientos" id="conocimientos">
+        <div>
+            <h2>Conocimientos</h2>
+        </div>
+        
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                            <figcaption>Java</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
+                            <figcaption>Kotlin</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                            <figcaption>C++</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+                            <figcaption>C#</figcaption>    
+                        </figure> 
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                            <figcaption>Node.js</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                            <figcaption>HTML</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                            <figcaption>CSS</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL">
+                            <figcaption>Oracle SQL</figcaption>    
+                        </figure>  
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server">
+                            <figcaption>SQL Server</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://unpkg.com/@tabler/icons/icons/outline/file-type-xml.svg" alt="XML">
+                            <figcaption>XML</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://unpkg.com/@tabler/icons/icons/outline/json.svg" alt="JSON">
+                            <figcaption>JSON</figcaption>    
+                        </figure>
+                    </td>
+                    <td>
+                        <figure>
+                            <img class="img_conocimientos" src="https://www.svgrepo.com/show/377770/application-xslt-xml.svg" alt="XSLT">
+                            <figcaption>XSLT</figcaption>    
+                        </figure>     
+                    </td>
+                </tr>
+            </table>        
+        </div>
     </section>
-    <section>
+
+    <section class="section_contacto" id="contacto">
         <h2>Contacto</h2>
         <form action="">
             <div>
-                <label for="">Nombre</label>
-                <input type="text" placeholder="Tu nombre">
+                <input type="text" placeholder="Nombre">
             </div>
             <div>
-
+                <input type="text" placeholder="Email">
+            </div>
+            <div>
+                <input type="tel" placeholder="Telefono">
+            </div>
+            <div>
+                <input type="text" placeholder="Mensaje"></textarea>
+            </div>
+            <div>
+                <button>Enviar</button>
             </div>
         </form>
     </section>
-    <footer>
-        Linkedin | Email | GitHub
+
+    <footer id="footer">
+        <a href="https://www.linkedin.com/in/juan-facundo-grimalt-55a025bb/" target="_blank">
+          <img class="social-icon invert" src="https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="mailto:jufagri@gmail.com">
+          <img class="social-icon invert" src="https://unpkg.com/@tabler/icons/icons/outline/mail.svg" alt="Email">
+        </a>
+        <a href="https://github.com/FGrimalt" target="_blank">
+          <img class="social-icon" src="https://cdn.simpleicons.org/github/000000" alt="GitHub">
+        </a>
     </footer>
 </body>
 </html>
